@@ -1,4 +1,4 @@
-[下載/download](https://github.com/alanchan20121201-prog/File-Transfer/releases/tag/windows)
+[下載/download](https://github.com/alanchan-io/File-Transfer/releases/tag/windows)
 
 # 區網快傳 LAN Quick Share
 
